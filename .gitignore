@@ -1,0 +1,24 @@
+# Exported sessions and transcripts. These contain real conversation text and
+# working directory names, so they must never be committed.
+claude-session-export/
+claude-export/
+claude-session-backup/
+*.session.json
+*.jsonl
+
+# Diagnostic output someone redirected to a file. Test-ClaudePaths.ps1 prints
+# account and org ids, so treat its output as private too.
+*.log
+diagnosis*.txt
+Test-ClaudePaths*.txt
+
+# Probe leftovers, in case a script was interrupted mid-probe.
+*.json.tmp
+.claude-write-probe*
+
+# Editors and OS
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+*~

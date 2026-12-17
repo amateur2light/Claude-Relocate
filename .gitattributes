@@ -1,0 +1,8 @@
+# PowerShell on Windows: keep CRLF in the working tree so the scripts look and
+# behave the same however the repo is cloned.
+* text=auto eol=crlf
+
+# Never touched by line-ending normalization.
+*.png binary
+*.jpg binary
+*.ico binary
